@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card shadow p-4">
+
+    <h2 class="text-center mb-4">
+        Courier Management Dashboard
+    </h2>
+
+    <div class="d-grid gap-3">
+
+        <a href="{{ url_for('add_courier') }}" class="btn btn-success btn-lg">
+            ➕ Add Courier
+        </a>
+
+        <a href="{{ url_for('couriers') }}" class="btn btn-primary btn-lg">
+            📦 View All Couriers
+        </a>
+
+        <a href="{{ url_for('logout') }}" class="btn btn-danger btn-lg">
+            🚪 Logout
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}
